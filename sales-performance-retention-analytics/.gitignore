@@ -1,0 +1,25 @@
+# Arquivos temporários
+*.log
+*.tmp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix.lock
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Dados grandes
+*.csv
+*.xlsx
+*.zip
+
+# Credenciais
+.env
